@@ -1,0 +1,13 @@
+{
+  "meta" : {
+    "message" : "OK",
+    "code" : 200
+  },
+  "data" : {
+    "appUpdateVersion" : "1.0.0",
+    "message" : "새로운 버전이 출시되었어요.\n앱을 업데이트 해주세요.",
+    "en_message" : "A new version has been released.\nPlease update the app.",
+    "newVersionHiddenGoogleAdmob" : "n",
+    "newVersionHiddenGoogleAdmobVersion" : "1.0.2"
+  }
+}
