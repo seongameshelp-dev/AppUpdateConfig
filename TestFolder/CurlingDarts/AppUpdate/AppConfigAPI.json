@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "code": 200,
+    "message": "OK"
+  },
+  "data": {
+    "latest_version": "1.2.0",
+    "min_required_version": "1.0.5",
+    "force_update": true,
+
+    "title": "업데이트 안내",
+    "message": "새로운 버전이 출시되었습니다.",
+    "en_message": "A new version is available.",
+
+    "store_url_android": "https://play.google.com/store/apps/details?id=com.app",
+    "store_url_ios": "https://apps.apple.com/app/id123456",
+
+    "show_popup": true,
+
+    "feature_flags": {
+      "hide_admob": false
+    }
+  }
+}
